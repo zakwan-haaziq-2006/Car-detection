@@ -9,6 +9,7 @@ print("Algorithm loaded..")
 
 print("Initializing the camera....")
 cam = cv2.VideoCapture(0)
+count = 1
 
 while  True :
     _,img = cam.read()
